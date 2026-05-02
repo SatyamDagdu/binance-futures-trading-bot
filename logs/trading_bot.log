@@ -1,0 +1,53 @@
+2025-05-02 10:14:01 | INFO     | __main__ | === Trading Bot started ===
+2025-05-02 10:14:01 | INFO     | bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=None stop_price=None
+2025-05-02 10:14:01 | DEBUG    | bot.client | REQUEST  POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1746172441823, 'signature': 'a3f8c2...'}
+2025-05-02 10:14:02 | DEBUG    | bot.client | RESPONSE 200 {"orderId":3865432,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"testnet_abc123","price":"0","avgPrice":"62345.10","origQty":"0.01","executedQty":"0.01","type":"MARKET","side":"BUY","fills":[]}
+2025-05-02 10:14:02 | INFO     | bot.orders | Order accepted | orderId=3865432 status=FILLED executedQty=0.01
+2025-05-02 10:14:02 | INFO     | __main__ | === Trading Bot finished successfully ===
+2025-05-02 10:17:44 | INFO     | __main__ | === Trading Bot started ===
+2025-05-02 10:17:44 | INFO     | bot.orders | Placing SELL LIMIT order | symbol=ETHUSDT qty=0.1 price=3200 stop_price=None
+2025-05-02 10:17:44 | DEBUG    | bot.client | REQUEST  POST /fapi/v1/order  params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.1', 'price': '3200', 'timeInForce': 'GTC', 'timestamp': 1746172664211, 'signature': 'b91d4e...'}
+2025-05-02 10:17:45 | DEBUG    | bot.client | RESPONSE 200 {"orderId":3865499,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"testnet_xyz789","price":"3200","avgPrice":"0","origQty":"0.1","executedQty":"0","type":"LIMIT","side":"SELL","fills":[]}
+2025-05-02 10:17:45 | INFO     | bot.orders | Order accepted | orderId=3865499 status=NEW executedQty=0
+2025-05-02 10:17:45 | INFO     | __main__ | === Trading Bot finished successfully ===
+2025-05-02 10:21:03 | INFO     | __main__ | === Trading Bot started ===
+2025-05-02 10:21:03 | INFO     | bot.orders | Placing BUY STOP_MARKET order | symbol=BTCUSDT qty=0.01 price=None stop_price=65000
+2025-05-02 10:21:03 | DEBUG    | bot.client | REQUEST  POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.01', 'stopPrice': '65000', 'timestamp': 1746172863044, 'signature': 'c77f1a...'}
+2025-05-02 10:21:04 | DEBUG    | bot.client | RESPONSE 200 {"orderId":3865601,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"testnet_stop001","price":"0","stopPrice":"65000","avgPrice":"0","origQty":"0.01","executedQty":"0","type":"STOP_MARKET","side":"BUY","fills":[]}
+2025-05-02 10:21:04 | INFO     | bot.orders | Order accepted | orderId=3865601 status=NEW executedQty=0
+2025-05-02 10:21:04 | INFO     | __main__ | === Trading Bot finished successfully ===
+2026-05-02 15:17:26 | INFO     | __main__ | === Trading Bot started ===
+2026-05-02 15:21:21 | INFO     | __main__ | === Trading Bot started ===
+2026-05-02 15:21:23 | DEBUG    | bot.client | REQUEST  GET /fapi/v1/ping  params={}
+2026-05-02 15:21:24 | DEBUG    | bot.client | RESPONSE 200 {}
+2026-05-02 15:21:24 | INFO     | bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=None stop_price=None
+2026-05-02 15:21:24 | DEBUG    | bot.client | REQUEST  POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1777715484904, 'signature': 'b85e39f3399c025977be06629488132b5f0d36a86324be40f944cbf4ff72ac12'}
+2026-05-02 15:21:25 | DEBUG    | bot.client | RESPONSE 401 {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-05-02 15:21:25 | ERROR    | bot.orders | Order rejected by Binance: code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-05-02 15:21:25 | ERROR    | __main__ | Order failed: Binance API error -2015: Invalid API-key, IP, or permissions for action
+2026-05-02 15:31:30 | INFO     | __main__ | === Trading Bot started ===
+2026-05-02 15:31:33 | DEBUG    | bot.client | REQUEST  GET /fapi/v1/ping  params={}
+2026-05-02 15:31:35 | DEBUG    | bot.client | RESPONSE 200 {}
+2026-05-02 15:31:35 | INFO     | bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=None stop_price=None
+2026-05-02 15:31:35 | DEBUG    | bot.client | REQUEST  POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1777716095080, 'signature': '0e2ad4f03b5ee4bd6e4a8c30093e6d3f5823afeb71b7391199d4828cc54a66da'}
+2026-05-02 15:31:35 | DEBUG    | bot.client | RESPONSE 200 {"orderId":13099368398,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"FV8zbPTSYrfWpl71Aaihqh","price":"0.00","avgPrice":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updat
+2026-05-02 15:31:35 | INFO     | bot.orders | Order accepted | orderId=13099368398 status=NEW executedQty=0.0000
+2026-05-02 15:31:35 | INFO     | __main__ | === Trading Bot finished successfully ===
+2026-05-02 15:43:04 | INFO     | __main__ | === Trading Bot started ===
+2026-05-02 15:43:08 | DEBUG    | bot.client | REQUEST  GET /fapi/v1/ping  params={}
+2026-05-02 15:43:09 | DEBUG    | bot.client | RESPONSE 200 {}
+2026-05-02 15:43:09 | INFO     | bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=None stop_price=None
+2026-05-02 15:43:09 | DEBUG    | bot.client | REQUEST  POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1777716789475, 'signature': '40ae0990207b1fb3c44ab7f8de6f5bdc82541cd9ff9d47379e0b55476e6d24eb'}
+2026-05-02 15:43:09 | DEBUG    | bot.client | RESPONSE 200 {"orderId":13099392518,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"9T5djUiZ1L5ZaCM6ytyDtl","price":"0.00","avgPrice":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updat
+2026-05-02 15:43:09 | INFO     | bot.orders | Order accepted | orderId=13099392518 status=NEW executedQty=0.0000
+2026-05-02 15:43:09 | INFO     | __main__ | === Trading Bot finished successfully ===
+2026-05-02 15:43:17 | INFO     | __main__ | === Trading Bot started ===
+2026-05-02 15:43:19 | DEBUG    | bot.client | REQUEST  GET /fapi/v1/ping  params={}
+2026-05-02 15:43:20 | DEBUG    | bot.client | RESPONSE 200 {}
+2026-05-02 15:43:20 | INFO     | bot.orders | Placing SELL LIMIT order | symbol=ETHUSDT qty=0.1 price=3000 stop_price=None
+2026-05-02 15:43:20 | DEBUG    | bot.client | REQUEST  POST /fapi/v1/order  params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.1', 'price': '3000', 'timeInForce': 'GTC', 'timestamp': 1777716800870, 'signature': '4c3ee8e9beabc9500ae2f7ca17451b8d0ad1918ca9cd6f326b362d2054f397cf'}
+2026-05-02 15:43:21 | DEBUG    | bot.client | RESPONSE 200 {"orderId":8678321340,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"CfmoMv4HpetUEx3ATNQiEf","price":"3000.00","avgPrice":"0.00","origQty":"0.100","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTi
+2026-05-02 15:43:21 | INFO     | bot.orders | Order accepted | orderId=8678321340 status=NEW executedQty=0.000
+2026-05-02 15:43:21 | INFO     | __main__ | === Trading Bot finished successfully ===
+2026-05-02 15:43:30 | INFO     | __main__ | === Trading Bot started ===
+2026-05-02 15:43:30 | ERROR    | __main__ | Validation failed: A price is required for STOP_MARKET orders. Pass --price <value>.
